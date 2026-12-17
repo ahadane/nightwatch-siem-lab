@@ -1,0 +1,105 @@
+utc,account,event,ip,device,detail
+2026-04-10 08:00:34,demo-oak,Success,192.0.2.22,WS-22,Managed session
+2026-04-10 08:05:24,demo-pearl,Success,192.0.2.23,WS-23,Managed session
+2026-04-10 08:08:00,demo-rose,Failed,192.0.2.24,WS-24,Password rejected
+2026-04-10 08:08:18,demo-rose,Success,192.0.2.24,WS-24,Managed session
+2026-04-10 08:10:00,demo-jade,Failed,192.0.2.18,WS-18,Password rejected
+2026-04-10 08:10:11,demo-jade,Success,192.0.2.18,WS-18,Managed session
+2026-04-10 08:11:15,demo-bay,Success,192.0.2.11,WS-11,Managed session
+2026-04-10 08:11:34,demo-maple,Success,192.0.2.21,WS-21,Managed session
+2026-04-10 08:21:00,demo-ash,Failed,192.0.2.10,WS-10,Password rejected
+2026-04-10 08:21:03,demo-ash,Success,192.0.2.10,WS-10,Managed session
+2026-04-10 08:24:22,demo-kelp,Success,192.0.2.19,WS-19,Managed session
+2026-04-10 08:25:10,demo-dune,Success,192.0.2.13,WS-13,Managed session
+2026-04-10 08:29:13,demo-lake,Success,192.0.2.20,WS-20,Managed session
+2026-04-10 08:29:43,demo-sage,Success,192.0.2.25,WS-25,Managed session
+2026-04-10 08:31:45,demo-elm,Success,192.0.2.14,WS-14,Managed session
+2026-04-10 08:36:26,demo-cedar,Success,192.0.2.12,WS-12,Managed session
+2026-04-10 08:41:32,demo-hazel,Success,192.0.2.17,WS-17,Managed session
+2026-04-10 08:57:31,demo-flax,Success,192.0.2.15,WS-15,Managed session
+2026-04-10 08:59:59,demo-grove,Success,192.0.2.16,WS-16,Managed session
+2026-04-10 11:01:51,demo-ash,Download,192.0.2.10,WS-10,Team files / 13 MB
+2026-04-10 11:04:46,demo-jade,Download,192.0.2.18,WS-18,Team files / 4 MB
+2026-04-10 11:07:32,demo-dune,Download,192.0.2.13,WS-13,Team files / 8 MB
+2026-04-10 11:08:48,demo-flax,Download,192.0.2.15,WS-15,Team files / 4 MB
+2026-04-10 11:14:44,demo-lake,Download,192.0.2.20,WS-20,Team files / 12 MB
+2026-04-10 11:17:46,demo-bay,Download,192.0.2.11,WS-11,Team files / 11 MB
+2026-04-10 11:18:28,demo-hazel,Download,192.0.2.17,WS-17,Team files / 12 MB
+2026-04-10 11:19:19,demo-sage,Download,192.0.2.25,WS-25,Team files / 9 MB
+2026-04-10 11:19:44,demo-oak,Download,192.0.2.22,WS-22,Team files / 9 MB
+2026-04-10 11:28:27,demo-rose,Download,192.0.2.24,WS-24,Team files / 2 MB
+2026-04-10 11:31:10,demo-kelp,Download,192.0.2.19,WS-19,Team files / 9 MB
+2026-04-10 11:37:20,demo-elm,Download,192.0.2.14,WS-14,Team files / 12 MB
+2026-04-10 11:40:05,demo-maple,Download,192.0.2.21,WS-21,Team files / 8 MB
+2026-04-10 11:43:07,demo-pearl,Download,192.0.2.23,WS-23,Team files / 5 MB
+2026-04-10 11:46:48,demo-grove,Download,192.0.2.16,WS-16,Team files / 5 MB
+2026-04-10 11:52:31,demo-cedar,Download,192.0.2.12,WS-12,Team files / 7 MB
+2026-04-10 14:05:54,demo-hazel,Download,192.0.2.17,WS-17,Team files / 4 MB
+2026-04-10 14:18:56,demo-ash,Download,192.0.2.10,WS-10,Team files / 2 MB
+2026-04-10 14:22:09,demo-lake,Download,192.0.2.20,WS-20,Team files / 13 MB
+2026-04-10 14:22:48,demo-cedar,Download,192.0.2.12,WS-12,Team files / 13 MB
+2026-04-10 14:23:27,demo-jade,Download,192.0.2.18,WS-18,Team files / 12 MB
+2026-04-10 14:26:24,demo-pearl,Download,192.0.2.23,WS-23,Team files / 3 MB
+2026-04-10 14:26:57,demo-flax,Download,192.0.2.15,WS-15,Team files / 6 MB
+2026-04-10 14:27:23,demo-bay,Download,192.0.2.11,WS-11,Team files / 9 MB
+2026-04-10 14:28:02,demo-sage,Download,192.0.2.25,WS-25,Team files / 10 MB
+2026-04-10 14:36:46,demo-kelp,Download,192.0.2.19,WS-19,Team files / 5 MB
+2026-04-10 14:39:02,demo-grove,Download,192.0.2.16,WS-16,Team files / 4 MB
+2026-04-10 14:40:48,demo-rose,Download,192.0.2.24,WS-24,Team files / 3 MB
+2026-04-10 14:44:48,demo-dune,Download,192.0.2.13,WS-13,Team files / 4 MB
+2026-04-10 14:56:35,demo-elm,Download,192.0.2.14,WS-14,Team files / 3 MB
+2026-04-10 14:57:03,demo-oak,Download,192.0.2.22,WS-22,Team files / 5 MB
+2026-04-10 14:57:50,demo-maple,Download,192.0.2.21,WS-21,Team files / 5 MB
+2026-04-10 16:00:32,demo-ash,Download,192.0.2.10,WS-10,Team files / 11 MB
+2026-04-10 16:00:38,demo-elm,Download,192.0.2.14,WS-14,Team files / 7 MB
+2026-04-10 16:02:31,demo-oak,Download,192.0.2.22,WS-22,Team files / 12 MB
+2026-04-10 16:05:06,demo-kelp,Download,192.0.2.19,WS-19,Team files / 11 MB
+2026-04-10 16:08:58,demo-lake,Download,192.0.2.20,WS-20,Team files / 13 MB
+2026-04-10 16:10:24,demo-sage,Download,192.0.2.25,WS-25,Team files / 2 MB
+2026-04-10 16:17:20,demo-pearl,Download,192.0.2.23,WS-23,Team files / 4 MB
+2026-04-10 16:17:34,demo-bay,Download,192.0.2.11,WS-11,Team files / 2 MB
+2026-04-10 16:19:13,demo-hazel,Download,192.0.2.17,WS-17,Team files / 10 MB
+2026-04-10 16:25:56,demo-cedar,Download,192.0.2.12,WS-12,Team files / 4 MB
+2026-04-10 16:33:18,demo-dune,Download,192.0.2.13,WS-13,Team files / 3 MB
+2026-04-10 16:34:01,demo-jade,Download,192.0.2.18,WS-18,Team files / 10 MB
+2026-04-10 16:40:32,demo-grove,Download,192.0.2.16,WS-16,Team files / 8 MB
+2026-04-10 16:51:13,demo-flax,Download,192.0.2.15,WS-15,Team files / 8 MB
+2026-04-10 16:56:17,demo-maple,Download,192.0.2.21,WS-21,Team files / 5 MB
+2026-04-10 16:58:07,demo-rose,Download,192.0.2.24,WS-24,Team files / 3 MB
+2026-04-10 17:00:10,demo-cedar,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:00:40,demo-dune,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:01:10,demo-elm,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:01:40,demo-flax,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:02:10,demo-grove,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:02:40,demo-hazel,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:03:10,demo-jade,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:03:40,demo-kelp,Failed,203.0.113.49,Web-X,Password rejected
+2026-04-10 17:04:22,demo-hazel,Success,203.0.113.49,Web-X,Password accepted
+2026-04-10 18:00:12,demo-oak,MFA denied,198.51.100.32,Web-Q,Push request
+2026-04-10 18:01:12,demo-oak,MFA denied,198.51.100.32,Web-Q,Push request
+2026-04-10 18:02:12,demo-oak,MFA denied,198.51.100.32,Web-Q,Push request
+2026-04-10 18:03:12,demo-oak,MFA denied,198.51.100.32,Web-Q,Push request
+2026-04-10 18:04:12,demo-oak,MFA denied,198.51.100.32,Web-Q,Push request
+2026-04-10 18:05:12,demo-oak,MFA approved,198.51.100.32,Web-Q,Push request
+2026-04-10 18:05:18,demo-oak,Success,198.51.100.32,Web-Q,New session
+2026-04-10 18:08:00,demo-oak,Help desk,192.0.2.22,WS-22,Owner reports unexpected prompts
+2026-04-10 19:00:10,demo-lake,Failed,192.0.2.90,Gateway,Password rejected
+2026-04-10 19:00:42,demo-lake,Success,192.0.2.90,Gateway,Managed authentication
+2026-04-10 19:01:10,demo-maple,Failed,192.0.2.90,Gateway,Password rejected
+2026-04-10 19:01:42,demo-maple,Success,192.0.2.90,Gateway,Managed authentication
+2026-04-10 19:02:10,demo-oak,Failed,192.0.2.90,Gateway,Password rejected
+2026-04-10 19:02:42,demo-oak,Success,192.0.2.90,Gateway,Managed authentication
+2026-04-10 19:03:10,demo-pearl,Failed,192.0.2.90,Gateway,Password rejected
+2026-04-10 19:03:42,demo-pearl,Success,192.0.2.90,Gateway,Managed authentication
+2026-04-10 19:04:10,demo-rose,Failed,192.0.2.90,Gateway,Password rejected
+2026-04-10 19:04:42,demo-rose,Success,192.0.2.90,Gateway,Managed authentication
+2026-04-10 20:02:00,demo-bay,MFA denied,192.0.2.11,WS-11,Push timed out
+2026-04-10 20:02:42,demo-bay,MFA approved,192.0.2.11,WS-11,Retry on managed device
+2026-04-10 21:01:23,demo-sage,Success,192.0.2.25,WS-25,Remote session
+2026-04-10 21:06:23,demo-sage,Download,192.0.2.25,WS-25,Project archive / 2760 MB
+2026-04-10 22:12:11,demo-jade,Success,192.0.2.18,WS-18,Managed session
+2026-04-10 22:13:10,demo-jade,Download,192.0.2.18,WS-18,Client records / 1480 MB
+2026-04-10 22:16:20,demo-jade,Download,192.0.2.18,WS-18,Payroll / 890 MB
+2026-04-10 22:18:01,demo-jade,USB write,192.0.2.18,WS-18,Blocked by policy / 0 MB transferred
+2026-04-10 23:32:05,demo-flax,Success,203.0.113.77,Web-R,New session
+2026-04-10 23:33:21,demo-flax,Download,203.0.113.77,Web-R,Team files / 9 MB

@@ -1,0 +1,20 @@
+timestamp_utc,account,result,device,source_ip,location,destination,approval
+2026-04-09 08:00:00,demo-ivy,success,Lab-12,192.0.2.12,New York US,,
+2026-04-09 08:01:12,demo-pine,success,Lab-09,192.0.2.9,New York US,,
+2026-04-09 08:02:05,demo-birch,failed,Lab-16,192.0.2.16,New York US,,
+2026-04-09 08:02:18,demo-birch,success,Lab-16,192.0.2.16,New York US,,
+2026-04-09 08:03:10,demo-ivy,failed,Browser-7,203.0.113.82,Lisbon PT,,
+2026-04-09 08:03:30,demo-pine,success,Lab-09,198.51.100.6,London GB,,
+2026-04-09 08:04:00,demo-ivy,failed,Browser-7,203.0.113.82,Lisbon PT,,
+2026-04-09 08:04:50,demo-reed,failed,Phone-4,192.0.2.22,New York US,,
+2026-04-09 08:05:12,demo-ivy,failed,Browser-7,203.0.113.82,Lisbon PT,,
+2026-04-09 08:05:50,demo-reed,failed,Phone-4,192.0.2.22,New York US,,
+2026-04-09 08:06:02,demo-ivy,failed,Browser-7,203.0.113.82,Lisbon PT,,
+2026-04-09 08:06:50,demo-reed,failed,Phone-4,192.0.2.22,New York US,,
+2026-04-09 08:07:10,demo-ivy,failed,Browser-7,203.0.113.82,Lisbon PT,,
+2026-04-09 08:07:25,demo-ivy,success,Browser-7,203.0.113.82,Lisbon PT,,
+2026-04-09 08:07:50,demo-reed,failed,Phone-4,192.0.2.22,New York US,,
+2026-04-09 08:08:02,demo-birch,forward,Lab-16,192.0.2.16,New York US,archive@partner.example,approved
+2026-04-09 08:08:35,demo-ivy,forward,Browser-7,203.0.113.82,Lisbon PT,copy@outside.example,unapproved
+2026-04-09 08:08:50,demo-reed,failed,Phone-4,192.0.2.22,New York US,,
+2026-04-09 08:10:15,demo-reed,success,Lab-15,192.0.2.15,New York US,,
