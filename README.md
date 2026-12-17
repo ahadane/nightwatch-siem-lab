@@ -30,4 +30,4 @@ On Windows, use `py -3` instead of `python` if that is how your Python installat
 
 ## Project credit
 
-Codex helped implement the simulator. I myself conducted the practice investigations, made the triage decisions, and wrote the reports. This is a training lab, and not a real functioning SIEM.
+Codex helped build the simulator. I investigated the alerts, made the triage decisions, and wrote the reports. This is a training lab, and not a real functioning SIEM.
