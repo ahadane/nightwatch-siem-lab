@@ -16,7 +16,7 @@ On Windows, use `py -3` instead of `python` if that is how your Python installat
 
 ## Investigation workflow
 
-1. Pick a ticket and trace activity by account, device, or IP.
+1. Pick a ticket and trace activity by account, device, or IP. 
 2. Cite the event IDs that support your decision, then state what the evidence does not prove.
 3. Decide whether to close as benign, escalate, or gather more evidence. Submit to compare your reasoning with the training debrief.
 
