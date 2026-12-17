@@ -2,6 +2,18 @@
 
 A local Python lab for practicing Tier 1 SOC investigations across two simulated shifts with all fictional data and realistic scenarios.
 
+## Run locally
+
+With Python 3.10+ installed, open a terminal in this folder. There are no third-party dependencies.
+
+| Task | Command | Open |
+| --- | --- | --- |
+| Shift 1 | `python app.py` | http://127.0.0.1:8766/ |
+| Shift 2 | `python shift2.py` | http://127.0.0.1:8767/ |
+| Tests | `python -B -m unittest -v` | |
+
+On Windows, use `py -3` instead of `python` if that is how your Python installation is available. The browser pages run on this computer only. Press Ctrl+C in the terminal to stop a shift.
+
 ## Investigation workflow
 
 1. Pick a ticket and trace activity by account, device, or IP.
