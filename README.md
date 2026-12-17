@@ -22,6 +22,14 @@ On Windows, use `py -3` instead of `python` if that is how your Python installat
 
 The lab creates local `cases.json` and `reports2.json` files for progress and notes. Those files are excluded from Git. Use fictional information only.
 
+## Case study: Ticket 201, suspicious sign-ins
+
+**What I checked.** I started with an authentication-failure alert and filtered the fictional log by the listed source IP, `203.0.113.49`. The same `Web-X` browser session label appeared on failed sign-ins for eight distinct accounts. At **17:04:22 UTC**, event **E076** showed a successful sign-in for `demo-hazel` from that same source and browser label. It was the only success in that group of attempts.
+
+**Why I escalated.** The reference desk distinguished browser sessions from managed workstations labeled `WS-*`. I compared the alert with normal activity: Hazel’s earlier managed sign-in came from `WS-17`. A browser session alone wasn't enough to call this an incident, but the failures across multiple accounts followed by one success from the same source made suspected password spraying and possible account compromise worth escalating. The events don't establish which passwords were tried, who signed in, or whether any files were accessed.
+
+**What I recommended.** I marked the ticket critical in the lab. In a real incident, I'd recommend temporarily restricting the affected account and revoking its active sessions under the response playbook. I'd then review activity after E076 for file access or account changes and check the other targeted accounts for follow-on activity. No real accounts or sessions were affected.
+
 ## Project credit
 
 Codex helped implement the simulator. The portfolio author conducted the practice investigations, made the triage decisions, and wrote the reports. This is a training lab, not a production SIEM.
